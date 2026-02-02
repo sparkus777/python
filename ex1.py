@@ -1,23 +1,17 @@
-from sys import argv #import module argv dlya archivacii v script
-from os.path import exists #import module dlya proverki filov
+def print_two(*args): #ukazivaem mnojestvo parametrov
+    arg1, arg2 = args #prisvoenie peremenim arg1,arg2 znacheniye args
+    print(f"arg1: {arg1}, arg2: {arg2}") #vivod arg1 i arg2
 
-script, from_file, to_file = argv #select name of script and peredacha parametrov v script
+def print_two_again(arg1, arg2):
+    print(f"arg1: {arg1}, arg2: {arg2}")    
 
-print(f"coppy info from file {from_file} in {to_file}") 
+def print_one(arg1):
+    print(f"arg1: {arg1}")
 
-in_file = open(from_file) #sozdanie peremenoi in_file
-indata = in_file.read()
+def print_none():
+    print("ya empty")
 
-print(f"curuent file has lenght {len(indata)} byte")
-
-print(f"is new file exist? {exists(to_file)}")
-print("for cancel press CTRL+C, to continue press ENTER")
-input()
-
-out_file = open(to_file, 'w')
-out_file.write(indata)
-
-print("welldone")
-
-out_file.close()
-in_file.close()
+print_two("mihail","artem")
+print_two_again("mihail", "artme")
+print_one("first")
+print_none()
