@@ -1,17 +1,33 @@
-def print_two(*args): #ukazivaem mnojestvo parametrov
-    arg1, arg2 = args #prisvoenie peremenim arg1,arg2 znacheniye args
-    print(f"arg1: {arg1}, arg2: {arg2}") #vivod arg1 i arg2
+def add(a, b):
+    print(f"apply {a} + {b}")
+    return a + b
 
-def print_two_again(arg1, arg2):
-    print(f"arg1: {arg1}, arg2: {arg2}")    
+def subtract(a, b):
+    print(f"vichitanie {a} - {b}")
+    return a - b 
 
-def print_one(arg1):
-    print(f"arg1: {arg1}")
+def multiply(a, b):
+    print(f"umnojenie {a} * {b}")
+    return a * b
 
-def print_none():
-    print("ya empty")
+def divide(a, b):
+    print(f"delenie {a} / {b}")
+    return a / b 
 
-print_two("mihail","artem")
-print_two_again("mihail", "artme")
-print_one("first")
-print_none()
+
+print("davaite sdelaem neskoliko vichislenie s pomoshiu function")
+
+age = add(30, 5)
+height = subtract(190, 4)
+weight = multiply(35, 2)
+iq = divide(250, 2)
+
+print(f"Vozrast: {age}, rost: {height}, ves: {weight}, iq: {iq}")
+
+
+x = float(input('vvedite x: '))
+y = float(input('vvedite y: '))
+
+resualt = add(x, y)
+
+print(f"rezultat = {resualt}")
